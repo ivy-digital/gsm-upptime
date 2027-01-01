@@ -1,7 +1,7 @@
 url: $STA_RIOCLARO_URL
-status: down
-code: 404
-responseTime: 647
-lastUpdated: 2027-01-01T04:02:54.000Z
+status: up
+code: 200
+responseTime: 551
+lastUpdated: 2027-01-01T11:43:59.679Z
 startTime: 2021-01-28T19:19:15.000Z
 generator: Upptime <https://github.com/upptime/upptime>
